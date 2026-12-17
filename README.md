@@ -73,6 +73,7 @@
 
 - Canvas Sparkly Circle Loader by Jack Rugile ([Demo](https://codepen.io/jackrugile/pen/JAKbg))
 - Sonic.js by James Padolsey ([Demo](http://padolsey.github.io/sonic-creator/#default)) ([Source](https://github.com/padolsey/sonic.js))
+- Loaders by onemilliontools.com ([Demo](https://loading.onemilliontools.com)) ([Source](https://github.com/lucas-project/omt-loaders))
 
 ## Build Your Own Spinner
 
